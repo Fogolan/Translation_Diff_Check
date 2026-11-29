@@ -9,3 +9,7 @@ When you run the audit, local Git commands read the selected repository's commit
 ## Processing and retention
 
 Claude Code processes the Git output in the active session and displays the report there. The plugin has no backend, telemetry, or independent storage. Command output and the report can appear in the Claude Code session transcript. Session storage and model processing follow your settings and your model provider's data policies. [Claude Code data usage](https://code.claude.com/docs/en/data-usage)
+
+## Contact
+
+For privacy questions, contact the maintainers through [GitHub Issues](https://github.com/Fogolan/Translation_Diff_Check/issues).

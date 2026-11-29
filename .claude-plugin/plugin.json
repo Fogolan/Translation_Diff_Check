@@ -7,6 +7,10 @@
     "name": "Fogolan"
   },
   "license": "MIT",
+  "repository": "https://github.com/Fogolan/Translation_Diff_Check",
+  "documentationUrl": "https://github.com/Fogolan/Translation_Diff_Check/blob/main/README.md",
+  "supportUrl": "https://github.com/Fogolan/Translation_Diff_Check/issues",
+  "privacyPolicyUrl": "https://github.com/Fogolan/Translation_Diff_Check/blob/main/PRIVACY.md",
   "keywords": [
     "next-intl",
     "i18n",

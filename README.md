@@ -16,6 +16,12 @@ The audit compares the committed `HEAD` snapshot with its merge base. By default
 /translation-diff-check:check --base origin/develop --source en-US --messages apps/storefront/messages
 ```
 
+For a PR targeting a release branch, select its local remote-tracking ref.
+
+```text
+/translation-diff-check:check --base origin/release/2.x
+```
+
 To try a local copy, start Claude Code in the repository you want to inspect.
 
 ```sh

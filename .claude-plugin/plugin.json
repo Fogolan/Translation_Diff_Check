@@ -1,0 +1,27 @@
+{
+  "name": "translation-diff-check",
+  "displayName": "Translation Diff Check",
+  "version": "0.1.0",
+  "description": "Catch missing translations and broken placeholders in your PR. Review changed next-intl JSON messages in Claude Code before merging.",
+  "author": {
+    "name": "Fogolan"
+  },
+  "license": "MIT",
+  "keywords": [
+    "next-intl",
+    "i18n",
+    "localization",
+    "missing translations",
+    "ICU messages",
+    "translation placeholders",
+    "pull request review",
+    "translation diff"
+  ],
+  "classification": {
+    "object_acted_on": [
+      "code"
+    ],
+    "work_department": "engineering",
+    "subject": "computing"
+  }
+}
